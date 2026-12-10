@@ -1,3 +1,3 @@
 # Luffy Doctor download
 
-Test builds of the Luffy Doctor Fire TV app. Grab the latest APK from Releases.
+Test build of the Luffy Doctor Fire TV app: LuffyDoctor.apk. Install it with the Downloader app.
